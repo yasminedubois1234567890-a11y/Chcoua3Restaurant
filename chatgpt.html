@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resaturant de Choucha3</title>
+    <style>
+     * {
+        margin: 0;
+        pdding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333;
+    }
+
+    header {
+    background-color: #29251f;
+    color: white;
+    text-align: center;
+    padding: 45px;
+    }
+
+    header h1 {
+    font-size: 40px;
+    letter-spacing: 5px;
+    }  
+
+    header p {
+    margin-top: 12px;
+    color: #d6b77a;
+    }
+
+    nav {
+    background-color: #40372e;
+    padding: 18px;
+    text-align: center;
+    }
+
+    nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    }
+
+    nav a:hover {
+    color: #d6b77a;
+    }
+
+    main {
+    width: 85%;
+    margin: 40px auto;
+    }
+
+    section {
+    margin-bottom: 60px;
+    }
+
+    h2 {
+    color: #8a5a32;
+    margin-bottom: 25px;
+    font-size: 28px;
+    }
+
+    .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    }
+
+    .plat {
+    background-color: white;
+    width: 250px;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px #00000015;
+    }
+
+    .plat img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    }   
+
+    .plat h3 {
+    margin: 15px;
+    }
+
+    .plat p {
+    margin: 0 15px 15px;
+    color: #777;
+    }
+
+    .plat strong {
+    margin-left: 15px;
+    color: #9b672f;
+    font-size: 18px;
+    }
+
+    footer {
+    background-color: #29251f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Restaurant de Choucha3</h1>
+        <p>Dites Bismilallah et savourez</p>
+    </header>
+
+    <nav>
+        <a href="#entrees">Entrées</a>
+        <a href="#plats">Plats</a>
+        <a href="#desserts">Desserts</a>
+    </nav>
+
+    <main>
+
+        <section id="entrees">
+            <h2>Nos Entrés</h2>
+
+            <div class="menu">
+
+                <div class="plat">
+                    <img src="3.jfif" alt="Salade">
+                    <h3>Salade fraîche</h3>
+                    <p>Légumes frais et sauce du chef.</p>
+                    <strong>35 DH</strong>
+                </div>
+
+                <div class="plat">
+                    <img src="4.jfif" alt="Soupe">
+                    <h3>Soupe du chef</h3>
+                    <p>Une soupe préparée chaque Semaine.</p>
+                    <strong>30 DH</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="plats">
+            <h2>Nos plats</h2>
+
+            <div class="menu">
+
+                <div class="plat">
+                    <img src="1.jfif" alt="Plat">
+                    <h3>Tajine Thri</h3>
+                    <p>Un délicieux Tajine venu ue d'Algérie</p>
+                    <strong>85 DH</strong>
+                </div>
+
+                <div class="plat">
+                    <img src="2.jfif" alt="Viande">
+                    <h3>CousCous</h3>
+                    <p>Une recette De couscous de Haute Qualiti</p>
+                    <strong>100 DH</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="desserts">
+            <h2>Nos desserts</h2>
+
+            <div class="menu">
+
+                <div class="plat">
+                    <img src="choucha3.jfif" alt="Glace">
+                    <h3>Glace gourmande</h3>
+                    <p>Une douceur pour la bouche mais trop froid</p>
+                    <strong>25 DH</strong>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Choucha3 - Ancien Footballeur Pro</p>
+    </footer>
+
+</body>
+</html>
